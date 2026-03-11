@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanya Professional Hair Salon & Academy – Hari Nagar, New Delhi</title>
+<meta name="description" content="Premium Bridal Makeup & Hair Experts in Hari Nagar. Rated 4.7★ by 1500+ happy clients. Book now on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D5A3;
+    --gold-dark: #A07830;
+    --black: #0D0D0D;
+    --charcoal: #1A1A1A;
+    --charcoal-mid: #2A2A2A;
+    --beige: #F5F0E8;
+    --beige-dark: #E8E0D0;
+    --white: #FFFFFF;
+    --text-muted: #888;
+    --border: rgba(201,168,76,0.25);
+    --shadow-gold: 0 4px 30px rgba(201,168,76,0.15);
+  }
+
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  /* ─── UTILITIES ─── */
+  .serif { font-family: 'Cormorant Garamond', serif; }
+  .gold  { color: var(--gold); }
+  .section-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 1rem;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--white);
+  }
+  .section-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .divider {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 1.5rem auto;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.85rem 2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.08);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .btn:hover::after { opacity: 1; }
+  .btn-gold {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--black);
+  }
+  .btn-outline {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+  }
+  .btn-outline:hover { background: rgba(201,168,76,0.1); }
+  .btn-whatsapp {
+    background: #25D366;
+    color: var(--white);
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 999;
+    padding: 1.2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(13,13,13,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s;
+  }
+  nav.scrolled { padding: 0.9rem 1.5rem; }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    color: var(--white);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links {
+    display: none;
+    gap: 2rem;
+    list-style: none;
+  }
+  @media(min-width:768px){
+    .nav-links { display: flex; }
+    .nav-links a {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+  }
+  .nav-cta {
+    font-size: 0.72rem;
+    padding: 0.6rem 1.3rem;
+  }
+
+  /* ─── HERO ─── */
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(160deg, rgba(13,13,13,0.55) 0%, rgba(13,13,13,0.75) 50%, rgba(13,13,13,0.97) 100%),
+      linear-gradient(135deg, #1a0a00 0%, #2a1500 30%, #0d0d0d 70%, #1a0808 100%);
+    animation: kenburns 18s ease-in-out infinite alternate;
+  }
+  /* Try to load image on top; CSS gradient is fallback if it fails */
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&q=80') center/cover no-repeat;
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+    z-index: 0;
+  }
+  @keyframes kenburns {
+    from { transform: scale(1.05) translateX(0); }
+    to   { transform: scale(1.12) translateX(-2%); }
+  }
+  .hero-grain {
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    opacity: 0.5;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 1.5rem 4rem;
+    max-width: 680px;
+    opacity: 1;
+    animation: fadeUp 1.2s ease forwards;
+  }
+  @keyframes fadeUp {
+    from { opacity:0.3; transform: translateY(20px); }
+    to   { opacity:1; transform: translateY(0); }
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid var(--border);
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--gold-light);
+    margin-bottom: 1.5rem;
+  }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 8vw, 4.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 1.2rem;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .hero-sub {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.72);
+    margin-bottom: 2.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .stars { color: #FFD700; letter-spacing: 1px; }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+  .hero-scroll {
+    position: absolute;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+  }
+  .scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse {
+    0%,100% { opacity:0.3; transform: scaleY(1); }
+    50% { opacity:1; transform: scaleY(1.2); }
+  }
+
+  /* ─── MARQUEE ─── */
+  .marquee-wrap {
+    background: var(--gold-dark);
+    padding: 0.8rem 0;
+    overflow: hidden;
+  }
+  .marquee-track {
+    display: flex;
+    gap: 3rem;
+    animation: marquee 22s linear infinite;
+    white-space: nowrap;
+  }
+  .marquee-track span {
+    font-size: 0.68rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--black);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .marquee-dot {
+    color: var(--black);
+    opacity: 0.5;
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ─── SECTIONS COMMON ─── */
+  section { padding: 5rem 1.5rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .text-center { text-align: center; }
+
+  /* ─── SERVICES ─── */
+  #services { background: var(--charcoal); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--border);
+    margin-top: 3rem;
+    border: 1px solid var(--border);
+  }
+  @media(min-width:600px){ .services-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media(min-width:900px){ .services-grid { grid-template-columns: repeat(4, 1fr); } }
+  .service-card {
+    background: var(--charcoal);
+    padding: 2rem 1.3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.8rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.35s;
+    cursor: pointer;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+  }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-card:hover { background: var(--charcoal-mid); }
+  .service-icon {
+    font-size: 2rem;
+    line-height: 1;
+    filter: grayscale(0.3);
+  }
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--white);
+  }
+  .service-desc {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+  .service-btn {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold-dark);
+    padding-bottom: 2px;
+    transition: color 0.3s;
+  }
+  .service-btn:hover { color: var(--gold-light); }
+
+  /* ─── PORTFOLIO ─── */
+  #portfolio { background: var(--black); }
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+    margin-top: 3rem;
+  }
+  @media(min-width:768px){ .portfolio-grid { grid-template-columns: repeat(3, 1fr); } }
+  .portfolio-card {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    background: var(--charcoal);
+    border: 1px solid var(--border);
+  }
+  .portfolio-card:first-child {
+    grid-column: span 2;
+    aspect-ratio: unset;
+    height: 320px;
+  }
+  @media(min-width:768px){
+    .portfolio-card:first-child { grid-column: span 1; aspect-ratio: 3/4; height: auto; }
+  }
+  .portfolio-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    display: block;
+  }
+  .portfolio-card:hover .portfolio-img { transform: scale(1.06); }
+  .portfolio-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(13,13,13,0.9) 0%, transparent 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.2rem;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .portfolio-card:hover .portfolio-overlay { opacity: 1; }
+  .portfolio-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.3rem;
+  }
+  .portfolio-caption {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: var(--white);
+  }
+  .portfolio-always {
+    position: absolute;
+    bottom: 0.8rem;
+    left: 0.8rem;
+    background: rgba(13,13,13,0.7);
+    border: 1px solid var(--border);
+    padding: 0.3rem 0.7rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    backdrop-filter: blur(4px);
+  }
+
+  /* ─── REVIEWS ─── */
+  #reviews { background: var(--charcoal); }
+  .rating-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 2.5rem 0;
+  }
+  .rating-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .rating-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .reviews-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+  @media(min-width:600px){ .reviews-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media(min-width:900px){ .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+  .review-card {
+    background: var(--charcoal-mid);
+    border: 1px solid var(--border);
+    padding: 1.8rem;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .review-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-gold);
+  }
+  .review-quote {
+    position: absolute;
+    top: 1.2rem; right: 1.2rem;
+    font-size: 3rem;
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    opacity: 0.2;
+    line-height: 1;
+  }
+  .review-stars { color: #FFD700; font-size: 0.85rem; margin-bottom: 0.8rem; }
+  .review-text {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.65;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+  .review-author {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .review-source {
+    font-size: 0.62rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+  }
+  .google-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 100px;
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.6);
+    margin-top: 2.5rem;
+  }
+  .google-g {
+    font-weight: 700;
+    background: linear-gradient(135deg, #4285F4, #EA4335, #FBBC05, #34A853);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* ─── ABOUT ─── */
+  #about {
+    background: var(--black);
+    display: grid;
+  }
+  .about-inner {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+  }
+  @media(min-width:768px){ .about-inner { grid-template-columns: 1fr 1fr; } }
+  .about-image-wrap {
+    position: relative;
+  }
+  .about-img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--border);
+  }
+  .about-accent {
+    position: absolute;
+    bottom: -1rem;
+    right: -1rem;
+    width: 60%;
+    height: 60%;
+    border: 1px solid var(--gold);
+    z-index: -1;
+    opacity: 0.3;
+  }
+  .about-stat-row {
+    display: flex;
+    gap: 2rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+  }
+  .stat-box { flex: 1; min-width: 100px; }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+  }
+  .about-text {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  /* ─── CERTS ─── */
+  #certs { background: var(--charcoal); }
+  .certs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+  @media(min-width:600px){ .certs-grid { grid-template-columns: repeat(3, 1fr); } }
+  .cert-card {
+    border: 1px solid var(--border);
+    padding: 2rem 1.2rem;
+    text-align: center;
+    position: relative;
+    background: var(--charcoal-mid);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .cert-card::before,
+  .cert-card::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-color: var(--gold);
+    border-style: solid;
+    opacity: 0.5;
+  }
+  .cert-card::before { top: 6px; left: 6px; border-width: 1px 0 0 1px; }
+  .cert-card::after  { bottom: 6px; right: 6px; border-width: 0 1px 1px 0; }
+  .cert-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-gold); }
+  .cert-icon { font-size: 2.2rem; margin-bottom: 0.8rem; }
+  .cert-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 0.4rem;
+  }
+  .cert-body {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+  .cert-stamp {
+    display: inline-block;
+    margin-top: 0.8rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--gold-dark);
+    padding: 0.25rem 0.7rem;
+  }
+
+  /* ─── BOOKING ─── */
+  #booking { background: var(--black); }
+  .booking-inner {
+    display: grid;
+    gap: 3rem;
+  }
+  @media(min-width:768px){ .booking-inner { grid-template-columns: 1fr 1fr; } }
+  .booking-form {
+    background: var(--charcoal);
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+  }
+  .form-group { margin-bottom: 1.2rem; }
+  .form-label {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+  .form-input, .form-select, .form-textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: var(--white);
+    padding: 0.85rem 1rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    transition: border-color 0.3s;
+    outline: none;
+    -webkit-appearance: none;
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus {
+    border-color: var(--gold);
+    background: rgba(201,168,76,0.04);
+  }
+  .form-select option { background: var(--charcoal); color: var(--white); }
+  .form-textarea { resize: vertical; min-height: 90px; }
+  .form-row { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
+  .submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--black);
+    border: none;
+    padding: 1rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    margin-top: 0.5rem;
+  }
+  .submit-btn:hover { opacity: 0.88; }
+  .booking-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .info-block {
+    background: var(--charcoal);
+    border: 1px solid var(--border);
+    padding: 1.8rem;
+  }
+  .info-block-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+  }
+  .info-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.65);
+  }
+  .info-icon { font-size: 1rem; flex-shrink: 0; margin-top: 0.05rem; }
+  .hours-table { width: 100%; font-size: 0.8rem; }
+  .hours-table td { padding: 0.3rem 0; color: rgba(255,255,255,0.65); }
+  .hours-table td:last-child { text-align: right; color: var(--gold-light); }
+  .wa-big {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    background: #25D366;
+    color: var(--white);
+    text-decoration: none;
+    padding: 1.1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background 0.3s;
+  }
+  .wa-big:hover { background: #1da554; }
+
+  /* ─── MAP ─── */
+  .map-embed {
+    width: 100%;
+    height: 200px;
+    border: 0;
+    filter: grayscale(0.8) contrast(1.1);
+    margin-top: 1rem;
+    display: block;
+  }
+
+  /* ─── CONTACT ─── */
+  #contact { background: var(--charcoal); padding-bottom: 3rem; }
+  .contact-cta {
+    text-align: center;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  .contact-cta p {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.55);
+    margin: 1rem 0 2rem;
+  }
+  .contact-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--black);
+    border-top: 1px solid var(--border);
+    padding: 3.5rem 1.5rem 1.5rem;
+  }
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    gap: 2.5rem;
+  }
+  @media(min-width:600px){ .footer-inner { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+  .footer-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    color: var(--white);
+    margin-bottom: 0.8rem;
+  }
+  .footer-brand span { color: var(--gold); }
+  .footer-tagline {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+  }
+  .footer-social {
+    display: flex;
+    gap: 0.8rem;
+  }
+  .social-btn {
+    width: 36px; height: 36px;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: all 0.3s;
+  }
+  .social-btn:hover { border-color: var(--gold); color: var(--gold); }
+  .footer-heading {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+  }
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .footer-links a {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom {
+    max-width: 1100px;
+    margin: 2.5rem auto 0;
+    border-top: 1px solid var(--border);
+    padding-top: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.68rem;
+    color: rgba(255,255,255,0.25);
+  }
+
+  /* ─── FLOATING WA ─── */
+  .float-wa {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 998;
+    width: 56px; height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100%{ box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+    50%     { box-shadow: 0 4px 30px rgba(37,211,102,0.7); }
+  }
+
+  /* ─── REVEAL ANIMATION ─── */
+  .reveal {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.hidden {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── MOBILE TWEAKS ─── */
+  @media(max-width:500px){
+    .form-row { grid-template-columns: 1fr; }
+    .hero-actions .btn { width: 100%; justify-content: center; }
+    .booking-form { padding: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Vanya <span>Salon</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#booking">Book</a></li>
+  </ul>
+  <a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Vanya%20Salon"
+     target="_blank"
+     class="btn btn-gold nav-cta">Book Now</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="stars">★★★★★</span>
+      <span>Hari Nagar's Premier Salon</span>
+    </div>
+    <h1 class="hero-title">Premium <em>Bridal Makeup</em> &amp; Hair Experts in Hari Nagar</h1>
+    <p class="hero-sub">
+      <span class="stars">★★★★★</span>
+      Rated 4.7 by 1500+ happy clients in Delhi
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Vanya%20Salon"
+         target="_blank" class="btn btn-whatsapp">
+        💬 Book on WhatsApp
+      </a>
+      <a href="tel:+918860273701" class="btn btn-outline">
+        📞 Call Now
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Bridal Makeup</span><span class="marquee-dot">◆</span>
+    <span>Hair Styling</span><span class="marquee-dot">◆</span>
+    <span>Keratin Treatment</span><span class="marquee-dot">◆</span>
+    <span>Hair Coloring</span><span class="marquee-dot">◆</span>
+    <span>Body Waxing</span><span class="marquee-dot">◆</span>
+    <span>Facials</span><span class="marquee-dot">◆</span>
+    <span>Hair Spa</span><span class="marquee-dot">◆</span>
+    <span>Academy Training</span><span class="marquee-dot">◆</span>
+    <!-- duplicate for seamless loop -->
+    <span>Bridal Makeup</span><span class="marquee-dot">◆</span>
+    <span>Hair Styling</span><span class="marquee-dot">◆</span>
+    <span>Keratin Treatment</span><span class="marquee-dot">◆</span>
+    <span>Hair Coloring</span><span class="marquee-dot">◆</span>
+    <span>Body Waxing</span><span class="marquee-dot">◆</span>
+    <span>Facials</span><span class="marquee-dot">◆</span>
+    <span>Hair Spa</span><span class="marquee-dot">◆</span>
+    <span>Academy Training</span><span class="marquee-dot">◆</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Our <em>Signature</em> Services</h2>
+      <div class="divider"></div>
+      <p style="font-size:.85rem;color:var(--text-muted);max-width:480px;margin:0 auto">
+        Every service delivered with precision, premium products, and a passion for beauty.
+      </p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon">👰</div>
+        <div class="service-name">Bridal Makeup</div>
+        <p class="service-desc">Timeless bridal looks crafted for your most special day — HD, airbrush &amp; traditional.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Bridal%20Makeup" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <div class="service-name">Party Makeup</div>
+        <p class="service-desc">Glamorous looks for every celebration — birthdays, functions &amp; events.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Party%20Makeup" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💇‍♀️</div>
+        <div class="service-name">Hair Styling</div>
+        <p class="service-desc">Cuts, blowouts, updos &amp; creative styles by experienced stylists.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Hair%20Styling" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌿</div>
+        <div class="service-name">Keratin Treatment</div>
+        <p class="service-desc">Frizz-free, silky smooth hair with professional keratin therapy.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Keratin%20Treatment" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💎</div>
+        <div class="service-name">Hair Smoothening</div>
+        <p class="service-desc">Long-lasting smoothening for manageable, shiny, healthy hair.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Hair%20Smoothening" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <div class="service-name">Hair Coloring</div>
+        <p class="service-desc">Global, highlights, balayage &amp; ombre with premium color brands.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Hair%20Coloring" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🕯️</div>
+        <div class="service-name">Body Waxing</div>
+        <p class="service-desc">Hygienic, comfortable full-body waxing with quality wax products.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Body%20Waxing" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌸</div>
+        <div class="service-name">Facials &amp; Skin</div>
+        <p class="service-desc">Rejuvenating facials, D-Tan, cleanup &amp; advanced skin treatments.</p>
+        <a href="https://wa.me/918860273701?text=I%20want%20to%20enquire%20about%20Facials" class="service-btn" target="_blank">Book Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title">Bridal <em>Portfolio</em></h2>
+      <div class="divider"></div>
+      <p style="font-size:.85rem;color:var(--text-muted);max-width:460px;margin:0 auto">
+        Real transformations by our expert makeup artists. Every bride deserves to feel extraordinary.
+      </p>
+    </div>
+    <div class="portfolio-grid reveal">
+      <div class="portfolio-card">
+        <img class="portfolio-img"
+          src="https://picsum.photos/seed/bridal1/800/600"
+          alt="Bridal Makeup Transformation" loading="lazy">
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Bridal Look</span>
+          <span class="portfolio-caption">Flawless Bridal Transformation</span>
+        </div>
+        <div class="portfolio-always">Vanya Salon</div>
+      </div>
+      <div class="portfolio-card">
+        <img class="portfolio-img"
+          src="https://picsum.photos/seed/hair1/600/800"
+          alt="Bridal Hair Styling" loading="lazy">
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Hair Styling</span>
+          <span class="portfolio-caption">Elegant Bridal Updo</span>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <img class="portfolio-img"
+          src="https://picsum.photos/seed/makeup1/600/800"
+          alt="Makeup Studio" loading="lazy">
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Party Look</span>
+          <span class="portfolio-caption">Glamour Party Makeup</span>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <img class="portfolio-img"
+          src="https://picsum.photos/seed/bridal2/600/800"
+          alt="Bridal Jewellery Makeup" loading="lazy">
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Traditional Bridal</span>
+          <span class="portfolio-caption">Classic Indian Bridal Look</span>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <img class="portfolio-img"
+          src="https://picsum.photos/seed/beauty1/600/800"
+          alt="Beauty Makeover" loading="lazy">
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Beauty Makeover</span>
+          <span class="portfolio-caption">Complete Beauty Transformation</span>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <img class="portfolio-img"
+          src="https://picsum.photos/seed/hair2/600/800"
+          alt="Hair Color Transformation" loading="lazy">
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Hair Color</span>
+          <span class="portfolio-caption">Balayage Transformation</span>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem" class="reveal">
+      <a href="https://wa.me/918860273701?text=I%20want%20to%20see%20more%20of%20your%20portfolio"
+         target="_blank" class="btn btn-outline">View Full Portfolio on WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Client Love</span>
+      <h2 class="section-title">Loved by <em>1500+</em> Clients</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="text-center reveal">
+      <div class="rating-hero">
+        <div class="rating-num">4.7</div>
+        <div class="stars" style="font-size:1.5rem">★★★★★</div>
+        <div class="rating-label">Average Google Rating • 1500+ Reviews</div>
+      </div>
+      <div class="google-badge">
+        <span class="google-g">G</span> Verified Google Reviews
+      </div>
+    </div>
+    <div class="reviews-grid reveal">
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best service. I give 5 stars for the keratin treatment. My hair feels silky and smooth. Highly recommend Vanya Salon to everyone!</p>
+        <div class="review-author">Priya Sharma</div>
+        <div class="review-source">Google Review · Verified Client</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Very good services at very affordable price. The makeup artist is highly professional and the bridal look was absolutely stunning.</p>
+        <div class="review-author">Anjali Verma</div>
+        <div class="review-source">Google Review · Verified Client</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">It was a relaxing experience when I visited. The facial left my skin glowing. The staff is warm, welcoming and very skilled.</p>
+        <div class="review-author">Neha Gupta</div>
+        <div class="review-source">Google Review · Verified Client</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Got my bridal makeup done here and I looked absolutely perfect on my wedding day. Thank you Vanya Salon for making my dream come true!</p>
+        <div class="review-author">Ritika Singh</div>
+        <div class="review-source">Google Review · Verified Client</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Hair smoothening results are amazing. It's been 3 months and my hair is still frizz-free. Best salon in Hari Nagar without any doubt.</p>
+        <div class="review-author">Sunita Yadav</div>
+        <div class="review-source">Google Review · Verified Client</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Party makeup was on point! Very clean and hygienic environment. The waxing service is top notch. Will definitely come back again soon.</p>
+        <div class="review-author">Meera Kapoor</div>
+        <div class="review-source">Google Review · Verified Client</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-image-wrap reveal">
+        <img class="about-img"
+          src="https://picsum.photos/seed/salon1/700/900"
+          alt="Vanya Salon Interior" loading="lazy">
+        <div class="about-accent"></div>
+      </div>
+      <div class="reveal">
+        <span class="section-label">About the Salon</span>
+        <h2 class="section-title">Where Beauty <em>Meets</em> Expertise</h2>
+        <div class="divider" style="margin-left:0"></div>
+        <div class="about-stat-row">
+          <div class="stat-box">
+            <div class="stat-num">12+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">1500+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">4.7 ★</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+        </div>
+        <p class="about-text">
+          Vanya Professional Hair Salon &amp; Academy is a trusted and celebrated beauty destination in Hari Nagar, New Delhi. Known for exceptional bridal makeup, expert hair styling, and modern beauty treatments, we have transformed thousands of clients and helped them look and feel their absolute best.
+        </p>
+        <p class="about-text">
+          Our team of experienced makeup artists and hair professionals use only high-quality, branded products to ensure lasting results. From timeless traditional bridal looks to contemporary styles, we tailor every service to our clients' unique vision.
+        </p>
+        <p class="about-text">
+          Beyond our salon services, we also run a professional beauty academy — empowering the next generation of beauty experts with hands-on training, certifications, and industry expertise.
+        </p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem">
+          <a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" class="btn btn-gold">Book Appointment</a>
+          <a href="tel:+918860273701" class="btn btn-outline">📞 08860273701</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Credentials</span>
+      <h2 class="section-title">Our <em>Certifications</em></h2>
+      <div class="divider"></div>
+      <p style="font-size:.85rem;color:var(--text-muted);max-width:440px;margin:0 auto">
+        Professionally trained, certified, and committed to delivering world-class beauty services.
+      </p>
+    </div>
+    <div class="certs-grid reveal">
+      <div class="cert-card">
+        <div class="cert-icon">🎓</div>
+        <div class="cert-name">Professional Beauty Diploma</div>
+        <p class="cert-body">Advanced diploma in professional beauty, makeup, and hair artistry from a recognized institute.</p>
+        <span class="cert-stamp">Certified</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">💄</div>
+        <div class="cert-name">Bridal Makeup Artist</div>
+        <p class="cert-body">Specialized certification in bridal makeup including HD, airbrush, and traditional styles.</p>
+        <span class="cert-stamp">Certified</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">✂️</div>
+        <div class="cert-name">Hair Styling Professional</div>
+        <p class="cert-body">Certified expertise in advanced cutting, coloring, smoothening, and keratin treatments.</p>
+        <span class="cert-stamp">Certified</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🌿</div>
+        <div class="cert-name">Keratin Specialist</div>
+        <p class="cert-body">Brand-certified specialist in professional keratin and smoothening treatment techniques.</p>
+        <span class="cert-stamp">Certified</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🏫</div>
+        <div class="cert-name">Academy License</div>
+        <p class="cert-body">Registered beauty training academy — empowering professionals with certified courses.</p>
+        <span class="cert-stamp">Accredited</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">⭐</div>
+        <div class="cert-name">Google 4.7 ★ Rated</div>
+        <p class="cert-body">Among the highest-rated salons in Hari Nagar &amp; West Delhi on Google Maps.</p>
+        <span class="cert-stamp">Verified</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:3rem">
+      <span class="section-label">Appointments</span>
+      <h2 class="section-title">Book Your <em>Session</em></h2>
+      <div class="divider"></div>
+      <p style="font-size:.85rem;color:var(--text-muted);max-width:420px;margin:0 auto">
+        Fill the form below or book instantly on WhatsApp. We respond within minutes.
+      </p>
+    </div>
+    <div class="booking-inner">
+      <!-- FORM -->
+      <div class="booking-form reveal">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;margin-bottom:1.5rem;color:var(--gold)">Request an Appointment</h3>
+        <form id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name">Full Name</label>
+              <input class="form-input" id="name" type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input class="form-input" id="phone" type="tel" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="service">Service Required</label>
+            <select class="form-select" id="service" required>
+              <option value="" disabled selected>Select a Service</option>
+              <option>Bridal Makeup</option>
+              <option>Party Makeup</option>
+              <option>Hair Styling</option>
+              <option>Keratin Treatment</option>
+              <option>Hair Smoothening</option>
+              <option>Hair Coloring</option>
+              <option>Body Waxing</option>
+              <option>Facials &amp; Skin Treatment</option>
+              <option>Hair Spa</option>
+              <option>Academy Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="date">Preferred Date</label>
+            <input class="form-input" id="date" type="date" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Additional Message</label>
+            <textarea class="form-textarea" id="message" placeholder="Tell us about your requirements…"></textarea>
+          </div>
+          <button type="submit" class="submit-btn">✦ Book Appointment</button>
+        </form>
+        <div style="margin-top:1.5rem;text-align:center">
+          <p style="font-size:.72rem;color:var(--text-muted);margin-bottom:0.8rem">Or book instantly on WhatsApp</p>
+          <a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Vanya%20Salon"
+             target="_blank" class="wa-big">
+            💬 Book Instantly on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="booking-info reveal">
+        <div class="info-block">
+          <div class="info-block-title">📍 Salon Location</div>
+          <div class="info-line">
+            <span class="info-icon">🏢</span>
+            <span>Gate No 2, Metro Station 125, Bala Sahib Gurudwara Rd, Near Manokamna Mandir, Bhagwan Nagar Phase 2, Hari Nagar, New Delhi</span>
+          </div>
+          <div class="info-line">
+            <span class="info-icon">📞</span>
+            <a href="tel:+918860273701" style="color:var(--gold-light);text-decoration:none">08860273701</a>
+          </div>
+          <iframe
+            class="map-embed"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.0!2d77.09!3d28.63!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM3JzQ4LjAiTiA3N8KwMDUnMjQuMCJF!5e0!3m2!1sen!2sin!4v1699000000000!5m2!1sen!2sin"
+            loading="lazy"
+            title="Vanya Salon Location"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <a href="https://maps.google.com/?q=Hari+Nagar+New+Delhi" target="_blank"
+             style="display:block;text-align:center;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-top:.8rem;text-decoration:none">
+            Open in Google Maps →
+          </a>
+        </div>
+        <div class="info-block">
+          <div class="info-block-title">🕐 Business Hours</div>
+          <table class="hours-table">
+            <tr><td>Monday – Friday</td><td>9:00 AM – 8:00 PM</td></tr>
+            <tr><td>Saturday</td><td>8:00 AM – 9:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:00 AM – 7:00 PM</td></tr>
+          </table>
+        </div>
+        <div class="info-block" style="text-align:center;border-color:rgba(37,211,102,0.3)">
+          <div style="font-size:2.5rem;margin-bottom:.5rem">💬</div>
+          <div class="info-block-title" style="color:#25D366">Quick WhatsApp Booking</div>
+          <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:1rem">Chat with us directly for instant confirmation &amp; special offers</p>
+          <a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Vanya%20Salon"
+             target="_blank" class="wa-big">
+            💬 Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-cta reveal">
+      <span class="section-label">Let's Connect</span>
+      <h2 class="section-title">Ready for Your <em>Transformation?</em></h2>
+      <p>Book an appointment today and experience why Hari Nagar trusts Vanya Salon for their most important moments.</p>
+      <div class="contact-actions">
+        <a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Vanya%20Salon"
+           target="_blank" class="btn btn-whatsapp">💬 Book on WhatsApp</a>
+        <a href="tel:+918860273701" class="btn btn-gold">📞 Call 08860273701</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Vanya <span>Salon</span></div>
+      <p class="footer-tagline">
+        Premium Hair Salon &amp; Makeup Studio in Hari Nagar, New Delhi.<br>
+        Rated 4.7★ by 1500+ happy clients on Google.<br><br>
+        Gate No 2, Metro Station 125, Bala Sahib Gurudwara Rd, Hari Nagar, New Delhi.
+      </p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+        <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+        <a href="https://wa.me/918860273701" target="_blank" class="social-btn" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Services</div>
+      <ul class="footer-links">
+        <li><a href="#">Bridal Makeup</a></li>
+        <li><a href="#">Party Makeup</a></li>
+        <li><a href="#">Hair Styling</a></li>
+        <li><a href="#">Keratin Treatment</a></li>
+        <li><a href="#">Hair Smoothening</a></li>
+        <li><a href="#">Hair Coloring</a></li>
+        <li><a href="#">Facials</a></li>
+        <li><a href="#">Academy</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+918860273701">📞 08860273701</a></li>
+        <li><a href="https://wa.me/918860273701" target="_blank">💬 WhatsApp Us</a></li>
+        <li><a href="#">Hari Nagar, New Delhi</a></li>
+        <li><a href="#">Mon–Fri: 9AM–8PM</a></li>
+        <li><a href="#">Sat: 8AM–9PM</a></li>
+        <li><a href="#">Sun: 9AM–7PM</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Vanya Professional Hair Salon & Academy. All rights reserved.</span>
+    <span>Made with ♥ in Hari Nagar, New Delhi</span>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/918860273701?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Vanya%20Salon"
+   target="_blank" class="float-wa" aria-label="WhatsApp">💬</a>
+
+<script>
+  // NAV SCROLL EFFECT
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // REVEAL ON SCROLL — add hidden first, then observe
+  const reveals = document.querySelectorAll('.reveal');
+  reveals.forEach(r => r.classList.add('hidden'));
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.remove('hidden');
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  reveals.forEach(r => observer.observe(r));
+
+  // BOOKING FORM – sends to WhatsApp
+  document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name    = document.getElementById('name').value;
+    const phone   = document.getElementById('phone').value;
+    const service = document.getElementById('service').value;
+    const date    = document.getElementById('date').value;
+    const msg     = document.getElementById('message').value;
+    const text = `Hi! I want to book an appointment at Vanya Salon.%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Service:* ${encodeURIComponent(service)}%0A*Date:* ${encodeURIComponent(date)}%0A*Message:* ${encodeURIComponent(msg || 'N/A')}`;
+    window.open(`https://wa.me/918860273701?text=${text}`, '_blank');
+  });
+</script>
+</body>
+</html>
